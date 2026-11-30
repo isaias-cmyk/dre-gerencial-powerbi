@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope: this license covers the code, Power BI project definitions (PBIP/PBIR/TMDL),
-scripts, tests and documentation in this repository.
-
-It does NOT cover the dataset in data/processed/. The data comes from the DRE
-challenge of the Xperiun data analytics course and is published here with
-authorization, for study and portfolio purposes only. Any other use requires
-permission from its owner.
